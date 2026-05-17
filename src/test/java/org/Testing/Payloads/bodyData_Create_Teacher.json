@@ -1,0 +1,17 @@
+{
+  "firstName": "rutuja",
+  "middleName": "anil",
+  "lastName": "pansare",
+  "email": "teacher@test.com",
+  "mobile": "7654649484",
+  "password": "123456",
+  "dob": "1998-06-14",
+  "gender": "1",
+  "defaultRole": "3",
+  "currentRole": "3",
+  "primarySubjectId": "274",
+  "secondarySubjectIds": "291",
+  "classes": "9,10",
+  "emergencyNumber": "7841596575",
+  "userName": "7654649484"
+}

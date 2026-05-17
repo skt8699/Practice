@@ -1,0 +1,13 @@
+{
+  "email": "Reviewer@gmail.com",
+  "userName": "jen",
+  "password": "123456",
+  "mobile": "7506577666",
+  "firstName": "jen",
+  "lastName": "doe",
+  "defaultRole": 4,
+  "currentRole": 4,
+  "classes": ["6", "7"],
+  "secondarySubjectIds": [2, 3],
+  "reviewerIds": [821, 1591]
+}

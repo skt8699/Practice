@@ -1,0 +1,22 @@
+{
+  "firstName": "Sanjeev",
+  "lastName": "miyata",
+  "rollNo": 10,
+  "admissionNumber": "20240101",
+  "userName": "20240101",
+  "dob": "2016-11-14",
+  "gender": 1,
+  "password": "123456",
+  "className": "6",
+  "sectionId": 1,
+  "parentsData": [
+    {
+      "parentFirstName": "takamura",
+      "parentLastName": "miyata",
+      "parentGender": 0,
+      "parentEmail": "takamura@gmail.com",
+      "parentMobileNumber": "6458789542",
+      "parentPassword": "123456"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+
+{
+  "firstName": "pxel",
+  "lastName": "principle",
+  "email": "principle@purepixel.com",
+  "mobile": "7845621478",
+  "userName": "7845621478",
+  "password": "123456",
+  "role": 9,
+  "gender": 0,
+  "dob": "1998-11-14",
+  "teacherData": {
+    "teacherQualification": 1,
+    "defaultRole": 2,
+    "currentRole": 2,
+    "role": 2,
+    "classes": ["7", "8"],
+    "primarySubjectId": 248
+  },
+  "coordinatorData": {
+    "role": 7,
+    "groupIds": ["64a448a3205ba361a449041c"]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "mobile": "7654649484",
+  "emergencyNumber": "7654649482",
+  "email": "rutu@gmail.com",
+  "userName": "7654649484",
+  "password": "123456",
+  "firstName": "rutuja",
+  "lastName": "pansare",
+  "middleName": "anil",
+  "gender": 1,
+  "dob": "1998-06-14",
+  "defaultRole": 3,
+  "currentRole": 3,
+  "classes": ["9", "10"],
+  "primarySubjectId": 274,
+  "secondarySubjectIds": [291]
+}
